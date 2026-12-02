@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bra Kofi’s — Handcrafted Shoes &amp; Sandals</title>
+  <meta name="description" content="Quality leather shoes, traditional sandals, loafers, and slides handcrafted for everyday comfort.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Bra <span>Kofi’s</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">=</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New Footwear Collection</p>
+          <h1>Handcrafted shoes &amp; sandals built for every step.</h1>
+          <p class="lead">Genuine leather footwear made with care—designed to keep you sharp and comfortable from workdays to weekends.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob b1">
+            <img src="images/IMG_2042.JPG" alt="Bra Kofi's handcraftedd leather loafers" class="hero-img">
+          </div>
+          <div class="blob b2">
+            <img src="images/IMG_2048.JPG" alt="Bra Kofi's handcraftedd leather sandals" class="hero-img">
+          </div>
+          <div class="blob b3">
+            <img src="images/IMG_2050.JPG" alt="Bra Kofi's handcraftedd leather slides" class="hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div>
+          <strong>Free delivery</strong>
+          <span>On orders over GHS 500</span>
+        </div>
+        <div>
+          <strong>Easy size exchange</strong>
+          <span>30-day hassle-free returns</span>
+        </div>
+        <div>
+          <strong>Built to last</strong>
+          <span>Genuine leather &amp; durable soles</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all &gt;</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by style</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Bra Kofi’s  Handcrafted Shoes and Sandals was founded with a simple goal: great footwear should look sharp and feel effortless from the very first step. We combine skilled local craftsmanship with durable materials to bring you shoes and sandals you can rely on every day.</p>
+      </div>
+    </section>
+
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>Have a question or want to work with us? Send us a message.</p>
+    <div class="contact-info">
+    <p>📞 Phone: 
+        <a href="tel:0531449747">+233 531449747</a>
+    </p>
+</div>
+
+    <form action="https://formsubmit.co/rkyeboah21@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+
+      <input type="email" name="email" placeholder="Your Email" required>
+
+      <input type="text" name="subject" placeholder="Subject">
+
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Bra Kofi’s. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">&times;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">GHS 0.00</strong>
+      </div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="css/js/products.js"></script>
+  <script src="css/js/cart.js"></script>
+  <script src="css/js/home.js"></script>
+</body>
+</html>
